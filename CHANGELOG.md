@@ -5,7 +5,7 @@ Version anchors: this file only (no package manifests yet; add here when one app
 
 ## 0.66.1 (patch) — 2026-11-30
 
-- `PENDING` Five camps picked up corrections sent through Camp Finder's Suggest a Correction form, most of them from camp staff and directors. Changes were checked against each camp's own website, and the few the website doesn't mention were accepted on the word of camp staff.
+- `6cc98ef` Five camps picked up corrections sent through Camp Finder's Suggest a Correction form, most of them from camp staff and directors. Changes were checked against each camp's own website, and the few the website doesn't mention were accepted on the word of camp staff.
   - Camp Cris Dobbins (Colorado) has a working website link again and now lists its full program, including the pool, lake boating, the archery, rifle, and shotgun ranges, ATV riding, horseback riding, and the zip line.
   - Pipsico Scout Reservation (Virginia) adds 17 activities and facilities named by its camp director, among them James River boating, the swimming pool, the climbing and rappelling tower, and provisional attendance.
   - Baiting Hollow Scout Camp (New York) adds shotgun.
