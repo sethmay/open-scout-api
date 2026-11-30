@@ -185,12 +185,19 @@ rejected.
 
 ## Queue
 
-### Cookbook — SHIPPED; seven follow-ups
+### Cookbook — SHIPPED; eight follow-ups
 
 `cookbook/` is 42 CI-gated recipes across Python/SQL/shell/TypeScript/C# plus three starter apps,
 gated by `python tools/validate_cookbook.py` (`--strict` in CI). Conventions and the recipe→trap
 map are in [`cookbook/README.md`](./cookbook/README.md). Adding a recipe: it must carry a `TRAP:`
 header line, assert invariants rather than record counts, and exit nonzero when they break.
+
+- **Generate the tombstone (and GeoJSON) consumer types.** `schema/v1/published-tombstone.schema.json`
+  (0.66.0) and `published-geojson` are not in `tools/gen_types.py`'s explicit `SCHEMAS` list, so
+  `cookbook/ts/src/recipes/aliases.test.ts` hand-types `interface Tombstone` (guarded by an
+  exact-key-set assertion). Next step: wire both schemas into `gen_types.py`, regenerate
+  `cookbook/ts/src/generated/v1.ts` + `cookbook/csharp/Generated/V1.cs`, and swap the TS recipe to
+  the generated type. Review: `.workbench/reviews/2026-11-30/104123-ts-aliases-tombstones-review.md`.
 
 - **`tools/gen_types.py`'s `$defs` classifier is now total — FIXED 0.56.5; three property-level
   gaps remain.** `build()` classified a `$def` as a scalar whenever its `type` was a plain `str`,

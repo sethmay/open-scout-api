@@ -5,7 +5,7 @@ Version anchors: this file only (no package manifests yet; add here when one app
 
 ## 0.66.2 (patch) — 2026-11-30
 
-- `PENDING` The camp-alias examples in the cookbook now describe what a retired camp id actually returns since 0.66.0: a small forwarding record pointing to the surviving camp, not a "not found" error. No data changed.
+- `PENDING` The camp-alias examples in the cookbook now describe what a retired camp id has returned since 0.66.0: a small forwarding record pointing to the surviving camp, not a "not found" error. No data changed.
   - The TypeScript alias example checks that a retired id serves that forwarding record and that it points to the same camp as the alias map. It had been asserting the old "not found" behavior, which failed the build's example check on every push since 0.66.0.
   - The Python and shell alias examples and the cookbook index say the same, so none of them still tell readers to expect a "not found" error for a merged camp.
 

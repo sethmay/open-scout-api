@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Resolve a retired camp id through the alias map instead of reading its tombstone as "gone".
+# Resolve a retired camp id through the alias map instead of reading its tombstone as "closed".
 #
 # TRAP: an id you stored last season drops out of the camp index, and its own URL serves a
 #       tombstone ({"gone": true, "moved_to": ...}) instead of a camp. The obvious conclusion --
 #       the camp closed -- is usually wrong. Duplicate listings get merged as the data improves,
-#       and the losing id is retired rather than deleted. Treating it as "gone" drops live camps
+#       and the losing id is retired rather than deleted. Treating it as closed drops live camps
 #       out of your app. The second trap is stopping after one hop: the map is emitted one camp
 #       at a time and is NOT transitively closed, so a merge target that was itself later merged
 #       away leaves a value that is another key -- and one hop lands on another retired id.

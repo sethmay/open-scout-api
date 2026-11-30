@@ -5,10 +5,11 @@
  *       is folded into its host camp. The retired id then drops out of `current/camps.json`,
  *       and `v1/camps/{id}.json` serves a tombstone (`{ gone: true, moved_to }`) instead of a
  *       camp, so a saved bookmark, a cached favourite or a foreign key in someone's database
- *       reads as "this camp closed" -- or, worse, as a camp record with no fields. It did not
- *       close; it was merged. The second trap is stopping after one hop: the map is written one
- *       camp at a time and is NOT transitively closed, so a merge target that was itself later
- *       merged away leaves a value that is another key, and one hop lands on another tombstone.
+ *       reads as "this camp closed" -- or, worse, as a camp record with no name or versions.
+ *       It did not close; it was merged. The second trap is stopping after one hop: the map is
+ *       written one camp at a time and is NOT transitively closed, so a merge target that was
+ *       itself later merged away leaves a value that is another key, and one hop lands on
+ *       another tombstone.
  * FIX:  consult `v1/camps/aliases.json` before concluding anything. It is a bare
  *       `{retired-id: surviving-id}` map -- no envelope, no `$schema`, no `items` -- so fetch
  *       it with `get`, not with the collection helper, and resolve ids through it on the way
