@@ -217,6 +217,48 @@
       "disposition": "rejected",
       "release": null,
       "note": "Parent (lower trust) closure claim: Camp Daniel Marshall 'doesn't belong to the council anymore (or is being sold)' and 'doesn't host summer camps; Camp Knox is Georgia-Carolina Council's only summer camp'. Source: gacacouncil.org/home?postTypeId=whatsNew. CONTRADICTED: council's own recent materials list Daniel Marshall as a current council camp (Google-cached /packcamp: 'our council camps: Knox Scout Reservation, Camp Daniel Marshall, or several other suitable sites'; a Camp Daniel Marshall Workday event page + active FB page). No sale/disposal evidence -> operating_status stays active (same pattern as Robert L. Cole / Firelands). SECONDARY (flagged, NOT changed): Knox is unambiguously the council's Scouts BSA resident summer camp (Summer Camp Weeks 1-2, staff dates); Daniel Marshall appears only for pack/Webelos/weekend camping and this record's /summer-camps website now redirects to home. Record's program_types [scouts_bsa_resident] + 'resident summer camp' summary may be a mislabel (category F) - HELD for human, no positive on-domain program source (council deep-links now 302 to home after a site migration)."
+    },
+    "o9Q5AYX": {
+      "camp": "ca-camp-cherry-valley",
+      "submitted": "2026-09-22",
+      "disposition": "accepted",
+      "release": "0.66.1",
+      "note": "Unit that attended (lower trust); partial. ACCEPTED: website -> https://campcherryvalley.org/ (camp's own site, was a scoutingevent registration portal); boat_access added (Cherry Cove on Catalina Island; the 2026 program guide schedules boat arrival/departure from Long Beach). REJECTED: rifle removal, contradicted by campcherryvalley.org/facilities ('modernized archery and rifle ranges') and /programs ('shooting rifles'). HELD: mountain_biking (guide offers the Cycling merit badge, but no MTB trails/program named) and flush_toilets (site says 'Bathrooms (with showers)', fixture type unstated). SECONDARY (flagged, NOT changed): the home page says 2027 adds a Cub Scout Resident Camp; program_types is scouts_bsa_resident only - revisit once the Cub program runs."
+    },
+    "PRxJbOd": {
+      "camp": "va-pipsico-scout-reservation",
+      "submitted": "2026-11-19",
+      "disposition": "accepted",
+      "release": "0.66.1",
+      "note": "Camp director (high trust) bulk feature add. Mapped labels to specific codes named on pipsicobsa.com (summer-camp-programs, our-camps/camp-lions, adventure-camp, resource-bank): swimming, canoeing, rowing, water_skiing, motorboating, pool, archery, rifle, shotgun (PEX), climbing_tower, rappelling, handicraft, nature_study, provisional_attendance, dining_hall. stem and cabins on the director's word (consistent, not explicit). shooting_sports/older_scout_program/waterfront already present (no-op). Credit requested, email only -> withheld."
+    },
+    "OQR0bQ8": {
+      "camp": "ny-baiting-hollow-scout-camp",
+      "submitted": "2026-11-29",
+      "disposition": "accepted",
+      "release": "0.66.1",
+      "note": "Camp staff (high trust): add Shotgun -> shotgun. Accepted on staff's word only: scoutingli.org/camping/baiting-hollow lists Archery, Rifle, Climbing Tower, COPE, Fishing but not shotgun; no council page contradicts. Confidence left at 0.8. Credit requested, email only -> withheld."
+    },
+    "VprYJ0l": {
+      "camp": "md-camp-horseshoe",
+      "submitted": "2026-11-29",
+      "disposition": "accepted",
+      "release": "0.66.1",
+      "note": "Camp staff website fix: /venue/camp-horseshoe/ -> https://cccscouting.org/camping/scouts-bsa/camp-horseshoe/ (live, the camp's Scouts BSA summer camp page). Anonymous."
+    },
+    "zEV0451": {
+      "camp": "co-camp-cris-dobbins",
+      "submitted": "2026-11-30",
+      "disposition": "accepted",
+      "release": "0.66.1",
+      "note": "Camp staff (high trust). Website 404 -> https://scoutingcolorado.org/programs/camps/mcneil-scout-ranch/summer-camp-scouts-bsa/. Ticked areas verified on that page and mapped: pool, canoeing, kayaking, sailing, rowing, archery, rifle, shotgun, cowboy_action_shooting, climbing, zip_line, atv, horseback, handicraft, stem, nature_study, first_year_program (EagleBound); dining_hall on staff's word. Off-site whitewater rafting (River Runners, Arkansas River) not added. confidence 0.6 -> 0.8. Anonymous."
+    },
+    "Yj2obrd": {
+      "camp": "co-camp-cris-dobbins",
+      "submitted": "2026-11-30",
+      "disposition": "rejected",
+      "release": null,
+      "note": "Camp staff: 'not only a cub scout camp but also a Scout camp'. NO-OP: program_types already [cub_resident, scouts_bsa_resident] and summary says Scouts BSA resident camp. Likely a Camp Finder display issue: CampCard.tsx filters the scouts_bsa category out of the program badges, so a mixed camp shows only a 'Cub' badge and reads as Cub-only. Flag for camp-finder, not a data change."
     }
   }
 }

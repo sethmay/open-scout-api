@@ -21,7 +21,7 @@
       "elevation_ft": 390,
       "july_high_f": 85,
       "july_low_f": 64,
-      "website": "https://cccscouting.org/venue/camp-horseshoe/",
+      "website": "https://cccscouting.org/camping/scouts-bsa/camp-horseshoe/",
       "program_types": [
         "scouts_bsa_resident"
       ],
@@ -186,6 +186,9 @@
           {
             "url": "https://cccscouting.org/wp-content/uploads/2026-Horseshoe-Camp-Guide-V.26.3.pdf",
             "accessed": "2026-07-25"
+          },
+          {
+            "citation": "Community correction via Camp Finder Suggest-a-Correction form; submitted by camp staff 2026-11-29 (submission VprYJ0l), kept anonymous at submitter request. Website changed from the council's venue listing to its Camp Horseshoe Scouts BSA summer camp page, confirmed live and naming the camp."
           }
         ],
         "method": "imported",

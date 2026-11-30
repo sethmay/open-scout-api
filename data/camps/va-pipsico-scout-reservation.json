@@ -50,9 +50,66 @@
         {
           "code": "older_scout_program",
           "note": "Veteran Camper programs run in parallel with base camp."
+        },
+        {
+          "code": "swimming"
+        },
+        {
+          "code": "pool",
+          "note": "An accessible 25-yard swimming pool with ramp access."
+        },
+        {
+          "code": "canoeing"
+        },
+        {
+          "code": "rowing"
+        },
+        {
+          "code": "water_skiing",
+          "note": "On the James River."
+        },
+        {
+          "code": "motorboating"
+        },
+        {
+          "code": "archery"
+        },
+        {
+          "code": "rifle"
+        },
+        {
+          "code": "shotgun",
+          "note": "Part of the Pipsico Experience (PEX) older-Scout program."
+        },
+        {
+          "code": "climbing_tower",
+          "note": "A 40-foot climbing and rappelling tower."
+        },
+        {
+          "code": "rappelling"
+        },
+        {
+          "code": "handicraft"
+        },
+        {
+          "code": "stem"
+        },
+        {
+          "code": "nature_study",
+          "note": "Ecology and conservation instruction."
+        },
+        {
+          "code": "provisional_attendance"
+        },
+        {
+          "code": "dining_hall",
+          "note": "An air-conditioned dining hall seating 400."
+        },
+        {
+          "code": "cabins"
         }
       ],
-      "features_verified_at": "2026-07-25",
+      "features_verified_at": "2026-11-30",
       "features_source_tier": "camp_page",
       "summary": null,
       "merged_from": [
@@ -73,6 +130,25 @@
           {
             "url": "https://pipsicobsa.com/summer-camp-programs/scoutsbsa-summer-camp/",
             "accessed": "2026-07-25"
+          },
+          {
+            "url": "https://pipsicobsa.com/summer-camp-programs/",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://pipsicobsa.com/our-camps/camp-lions/",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://pipsicobsa.com/summer-camp-programs/adventure-camp/",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://pipsicobsa.com/resource-bank/",
+            "accessed": "2026-11-30"
+          },
+          {
+            "citation": "Community correction via Camp Finder Suggest-a-Correction form; submitted by the camp director 2026-11-19 (submission PRxJbOd); submitter requested credit but provided only an email, which is withheld. Added the director's areas, mapped to the specific codes the camp's own pages name: James River aquatics (swimming, canoeing, rowing, water skiing, motorboating), a 25-yard pool, a 40-foot climbing and rappelling tower, rifle and shotgun in the PEX older-Scout program, archery, handicraft, ecology and conservation (nature_study), a provisional Scout guide and application, and an air-conditioned dining hall. stem and cabins accepted on the director's word (the camp pages are consistent with both; cabins appear in ranger maintenance listings). Shooting sports, older-scout program, and waterfront were already recorded."
           }
         ],
         "method": "curated",

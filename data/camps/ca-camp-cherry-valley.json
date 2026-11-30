@@ -21,7 +21,7 @@
       "elevation_ft": 40,
       "july_high_f": 73,
       "july_low_f": 60,
-      "website": "https://scoutingevent.com/033-CherryValley",
+      "website": "https://campcherryvalley.org/",
       "program_types": [
         "scouts_bsa_resident"
       ],
@@ -35,6 +35,10 @@
         {
           "code": "bathhouse",
           "note": "Bathrooms with showers in the up-canyon camping area."
+        },
+        {
+          "code": "boat_access",
+          "note": "On Santa Catalina Island; campers travel to camp by boat from Long Beach."
         },
         {
           "code": "canoeing"
@@ -124,7 +128,7 @@
           "code": "wilderness_survival"
         }
       ],
-      "features_verified_at": "2026-07-26",
+      "features_verified_at": "2026-11-30",
       "features_source_tier": "guide",
       "summary": null,
       "provenance": {
@@ -155,6 +159,13 @@
           {
             "url": "https://campreservation.com/033/Camps/91",
             "accessed": "2026-07-26"
+          },
+          {
+            "url": "https://campcherryvalley.org/",
+            "accessed": "2026-11-30"
+          },
+          {
+            "citation": "Community correction via Camp Finder Suggest-a-Correction form; submitted by a unit that attended 2026-09-22 (submission o9Q5AYX), kept anonymous at submitter request. Website changed from a registration portal to the camp's own site. Added boat_access: the camp sits at Cherry Cove on Santa Catalina Island and the program guide schedules campers' arrival and departure by boat from Long Beach. Declined the rifle removal (the camp's facilities page describes modernized archery and rifle ranges and the programs page lists rifle shooting). Held mountain biking (the guide offers the Cycling merit badge but names no mountain-bike trails or program) and flush toilets (the camp describes bathrooms with showers but not the fixture type) for lack of an on-domain source."
           }
         ],
         "method": "imported",
