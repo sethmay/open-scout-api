@@ -3,6 +3,14 @@
 One section per merge into `main`; newest first. Conventions: `skill://semver`.
 Version anchors: this file only (no package manifests yet; add here when one appears).
 
+## 0.66.1 (patch) — 2026-11-30
+
+- `PENDING` Five camps picked up corrections sent through Camp Finder's Suggest a Correction form, most of them from camp staff and directors. Changes were checked against each camp's own website, and the few the website doesn't mention were accepted on the word of camp staff.
+  - Camp Cris Dobbins (Colorado) has a working website link again and now lists its full program, including the pool, lake boating, the archery, rifle, and shotgun ranges, ATV riding, horseback riding, and the zip line.
+  - Pipsico Scout Reservation (Virginia) adds 17 activities and facilities named by its camp director, among them James River boating, the swimming pool, the climbing and rappelling tower, and provisional attendance.
+  - Baiting Hollow Scout Camp (New York) adds shotgun.
+  - Camp Horseshoe (Maryland) and Camp Cherry Valley (California) now link to each camp's own page instead of a venue listing or a registration portal. Cherry Valley is also marked as reachable only by boat.
+
 ## 0.66.0 (minor) — 2026-09-11
 
 - `262b203` A retired camp id now forwards to the camp it became instead of returning "not found," and the rules that keep a saved link working are written down. This settles the contract questions that were holding up a 1.0. Additive; nothing existing changed.

@@ -21,7 +21,7 @@
       "elevation_ft": 6710,
       "july_high_f": 83,
       "july_low_f": 52,
-      "website": "https://scoutingcolorado.org/camps/peaceful-valley-scout-ranch/camp-cris-dobbins/",
+      "website": "https://scoutingcolorado.org/programs/camps/mcneil-scout-ranch/summer-camp-scouts-bsa/",
       "program_types": [
         "cub_resident",
         "scouts_bsa_resident"
@@ -32,9 +32,68 @@
         },
         {
           "code": "swimming"
+        },
+        {
+          "code": "pool",
+          "note": "The Gates Aquatics Center pool, open to every camper during afternoon program."
+        },
+        {
+          "code": "canoeing"
+        },
+        {
+          "code": "kayaking"
+        },
+        {
+          "code": "sailing"
+        },
+        {
+          "code": "rowing"
+        },
+        {
+          "code": "archery"
+        },
+        {
+          "code": "rifle"
+        },
+        {
+          "code": "shotgun"
+        },
+        {
+          "code": "cowboy_action_shooting",
+          "note": "An open-time activity for Scouts and adults age 14 and up."
+        },
+        {
+          "code": "climbing"
+        },
+        {
+          "code": "zip_line"
+        },
+        {
+          "code": "atv",
+          "note": "An ATV RiderCourse for beginners and trail riding for experienced riders, age 14 and up."
+        },
+        {
+          "code": "horseback",
+          "note": "Horsemanship merit badge plus trail rides open to any camper."
+        },
+        {
+          "code": "handicraft"
+        },
+        {
+          "code": "stem"
+        },
+        {
+          "code": "nature_study"
+        },
+        {
+          "code": "first_year_program",
+          "note": "EagleBound rank-advancement classes for newer Scouts."
+        },
+        {
+          "code": "dining_hall"
         }
       ],
-      "features_verified_at": "2026-07-25",
+      "features_verified_at": "2026-11-30",
       "features_source_tier": "camp_page",
       "summary": "Scouts BSA resident summer camp within McNeil Scout Ranch at Peaceful Valley in Colorado, offering 50+ merit badges, an outdoor pool with water slides, and an Olympic shotgun range.",
       "provenance": {
@@ -51,12 +110,23 @@
           {
             "url": "https://scoutingcolorado.org/programs/camps/mcneil-scout-ranch/cub-scout-camping/",
             "accessed": "2026-07-25"
+          },
+          {
+            "url": "https://scoutingcolorado.org/programs/camps/mcneil-scout-ranch/summer-camp-scouts-bsa/",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://scoutingcolorado.org/programs/camps/mcneil-scout-ranch/join-our-staff/",
+            "accessed": "2026-11-30"
+          },
+          {
+            "citation": "Community correction via Camp Finder Suggest-a-Correction form; submitted by camp staff 2026-11-30 (submission zEV0451), kept anonymous at submitter request. The stored website returned 404; replaced with the council's current Camp Cris Dobbins Scouts BSA summer camp page. Added the submitter's areas (aquatics, shooting sports, climbing, horseback riding, ATV, zip line, handicraft, STEM, nature study, first-year program, pool), each confirmed on that page and mapped to the specific codes it names (Silver Lake canoeing, kayaking, sailing, and rowing; archery, rifle, shotgun, and cowboy action; EagleBound rank advancement as the first-year program). dining_hall accepted on camp staff's word; the page does not describe the dining facility but is consistent with it (the staff page cites camp-provided meals)."
           }
         ],
         "method": "imported",
         "verified_at": "2026-07-17",
         "imported_at": "2026-07-21",
-        "confidence": 0.6,
+        "confidence": 0.8,
         "notes": "Coordinate refined 2026-07-22 from the camp's street address (was a city/state-centroid approximation). Imported from camp-finder; raw description and sessions dropped (operational data stays at the council site). verified_at is camp-finder's own source-confirmation date; imported_at is when open-scout-api ingested it. The evergreen summary is original prose regenerated from that description, excluding dates/fees/schedules. camp_type classified from program_types. Features surveyed 2026-07-25 against the council's own camp page (that page is explicitly not an exhaustive activity list, so absence of a code is not evidence of absence)."
       },
       "merged_from": [
