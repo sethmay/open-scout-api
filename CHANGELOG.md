@@ -3,6 +3,12 @@
 One section per merge into `main`; newest first. Conventions: `skill://semver`.
 Version anchors: this file only (no package manifests yet; add here when one appears).
 
+## 0.66.2 (patch) — 2026-11-30
+
+- `PENDING` The camp-alias examples in the cookbook now describe what a retired camp id actually returns since 0.66.0: a small forwarding record pointing to the surviving camp, not a "not found" error. No data changed.
+  - The TypeScript alias example checks that a retired id serves that forwarding record and that it points to the same camp as the alias map. It had been asserting the old "not found" behavior, which failed the build's example check on every push since 0.66.0.
+  - The Python and shell alias examples and the cookbook index say the same, so none of them still tell readers to expect a "not found" error for a merged camp.
+
 ## 0.66.1 (patch) — 2026-11-30
 
 - `6cc98ef` Five camps picked up corrections sent through Camp Finder's Suggest a Correction form, most of them from camp staff and directors. Changes were checked against each camp's own website, and the few the website doesn't mention were accepted on the word of camp staff.

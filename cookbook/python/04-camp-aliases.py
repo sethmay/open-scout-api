@@ -1,8 +1,9 @@
 """Redirect a retired camp id to the listing that survived a merge.
 
-TRAP: an id saved in a bookmark or a user's saved search 404s, or -- worse, because it is
-      silent -- quietly falls out of a `current/camps.json` scan, after two duplicate listings
-      for the same property were merged into one. The id was never wrong. It was retired.
+TRAP: an id saved in a bookmark or a user's saved search serves a tombstone instead of a camp,
+      or -- worse, because it is silent -- quietly falls out of a `current/camps.json` scan,
+      after two duplicate listings for the same property were merged into one. The id was never
+      wrong. It was retired.
 FIX:  `v1/camps/aliases.json` is the redirect table. It is a BARE `{retired: surviving}` map:
       no `$schema`, no envelope, no `items` array to unwrap, so the collection-reading helper
       does not apply to it. Resolve an unknown id through the map before deciding it is gone,

@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
-# Resolve a retired camp id through the alias map before giving up on a 404.
+# Resolve a retired camp id through the alias map instead of reading its tombstone as "gone".
 #
-# TRAP: an id you stored last season now 404s, and the obvious conclusion -- the camp closed --
-#       is usually wrong. Duplicate listings get merged as the data improves, and the losing id
-#       is retired rather than deleted. Treating 404 as "gone" drops live camps out of your app.
-#       The second trap is stopping after one hop: the map is emitted one camp at a time and is
-#       NOT transitively closed, so a merge target that was itself later merged away leaves a
-#       value that is another key -- and one hop lands on an id that still 404s.
+# TRAP: an id you stored last season drops out of the camp index, and its own URL serves a
+#       tombstone ({"gone": true, "moved_to": ...}) instead of a camp. The obvious conclusion --
+#       the camp closed -- is usually wrong. Duplicate listings get merged as the data improves,
+#       and the losing id is retired rather than deleted. Treating it as "gone" drops live camps
+#       out of your app. The second trap is stopping after one hop: the map is emitted one camp
+#       at a time and is NOT transitively closed, so a merge target that was itself later merged
+#       away leaves a value that is another key -- and one hop lands on another retired id.
 # FIX:  on a miss, look the id up in v1/camps/aliases.json and follow the map TRANSITIVELY,
 #       until you reach an id the API actually publishes. Note the shape: that file is a BARE
 #       map of old-id -> current-id, with no envelope, no `count` and no `$schema`, so
@@ -91,9 +92,9 @@ if [[ -n "$UNRESOLVED" ]]; then
   exit 1
 fi
 
-# Having resolved it, fetch the document the retired id could never have reached. The fetch is
-# its own assignment, not an argument: a command substitution inside `printf ...` would leave
-# printf's exit status to mask curl's, so a 404 here would print nothing and still exit 0.
+# Having resolved it, fetch the live document the retired id's tombstone only points toward. The
+# fetch is its own assignment, not an argument: a command substitution inside `printf ...` would
+# leave printf's exit status to mask curl's, so a 404 here would print nothing and still exit 0.
 DOC="$(fetch "v1/camps/$CURRENT.json")"
 printf '%s\n' "$DOC" | jq -r '
   "  kind            \(.kind)",
